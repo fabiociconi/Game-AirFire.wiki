@@ -1,5 +1,5 @@
-[[https://github.com/fabiociconi/Game-AirFire/blob/master/Document/Untitled.png]]
+# Welcome to the Game-AirFire.
 
-Welcome to the Game-AirFire.
+http://airfire.azurewebsites.net/
 
 
